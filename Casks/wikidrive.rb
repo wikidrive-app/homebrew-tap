@@ -2,8 +2,7 @@ cask "wikidrive" do
   version "1.2.36"
   sha256 "7335e1099452e262a9097820a4b39a62b1e05ca0c3ec827337b3ef645daee8e4"
 
-  url "https://wikidrive.app/download/files/WikiDrive_1.2.36_universal.dmg",
-      verified: "wikidrive.app/download/files/"
+  url "https://wikidrive.app/download/files/WikiDrive_1.2.36_universal.dmg"
   name "WikiDrive"
   desc "AI team chatroom & cloud workspace connecting ChatGPT, Claude, Cursor, and Gemini"
   homepage "https://wikidrive.app/"
@@ -16,7 +15,7 @@ cask "wikidrive" do
   end
 
   auto_updates true
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "WikiDrive.app"
 
