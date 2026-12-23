@@ -1,8 +1,8 @@
 cask "wikidrive" do
-  version "1.2.34"
-  sha256 "f95138d77688c6c61dca062297c19f5edf48bb98404e182c60ee6f14319cf067"
+  version "1.2.35"
+  sha256 "080442536c9ecb6346d2b8950c5ed34dde24ebaedbd499268dee9a45fbca18d6"
 
-  url "https://wikidrive.app/download/files/WikiDrive_1.2.34_universal.dmg",
+  url "https://wikidrive.app/download/files/WikiDrive_1.2.35_universal.dmg",
       verified: "wikidrive.app/download/files/"
   name "WikiDrive"
   desc "AI team chatroom & cloud workspace connecting ChatGPT, Claude, Cursor, and Gemini"
